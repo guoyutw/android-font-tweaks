@@ -1,0 +1,22 @@
+<fontFamilyUpdateRequest>
+  <family name="sans-serif">
+    <font name="GoogleSansFlex-Regular" weight="100" slant="0" axis="'wght' 100,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="100" slant="1" axis="'wght' 100,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="0" axis="'wght' 250,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="1" axis="'wght' 250,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="0" axis="'wght' 375,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="1" axis="'wght' 375,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'wght' 475,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'wght' 525,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'wght' 575,'ROND' 65,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'wght' 575,'ROND' 65,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'ROND' 60,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'wght' 610,'ROND' 60,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 700,'ROND' 55,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="1" axis="'wght' 700,'ROND' 55,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="0" axis="'wght' 800,'ROND' 50,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="1" axis="'wght' 800,'ROND' 50,'wdth' 85,'opsz' 14,'slnt' -10" />
+  </family>
+</fontFamilyUpdateRequest>
