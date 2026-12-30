@@ -1,22 +1,216 @@
+<?xml version='1.0' encoding='utf-8'?>
 <fontFamilyUpdateRequest>
   <family name="sans-serif">
     <font name="GoogleSansFlex-Regular" weight="100" slant="0" axis="'wght' 100,'ROND' 70,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="100" slant="1" axis="'wght' 100,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="100" slant="1" axis="'wght' 100,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="200" slant="0" axis="'wght' 250,'ROND' 70,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="200" slant="1" axis="'wght' 250,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="1" axis="'wght' 250,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="300" slant="0" axis="'wght' 375,'ROND' 70,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="300" slant="1" axis="'wght' 375,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="1" axis="'wght' 375,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'ROND' 70,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'wght' 475,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'wght' 475,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'ROND' 70,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'wght' 525,'ROND' 70,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'wght' 525,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'wght' 575,'ROND' 65,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'wght' 575,'ROND' 65,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'wght' 575,'slnt' -10,'ROND' 65,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'ROND' 60,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'wght' 610,'ROND' 60,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'wght' 610,'slnt' -10,'ROND' 60,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 700,'ROND' 55,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="800" slant="1" axis="'wght' 700,'ROND' 55,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="1" axis="'wght' 700,'slnt' -10,'ROND' 55,'wdth' 85,'opsz' 14" />
     <font name="GoogleSansFlex-Regular" weight="900" slant="0" axis="'wght' 800,'ROND' 50,'wdth' 85,'opsz' 14" />
-    <font name="GoogleSansFlex-Regular" weight="900" slant="1" axis="'wght' 800,'ROND' 50,'wdth' 85,'opsz' 14,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="1" axis="'wght' 800,'slnt' -10,'ROND' 50,'wdth' 85,'opsz' 14" />
+  </family>
+  <family name="sans-serif-condensed">
+    <font name="GoogleSansFlex-Regular" weight="100" slant="0" axis="'wght' 100,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="100" slant="1" axis="'wght' 100,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="0" axis="'wght' 250,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="1" axis="'wght' 250,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="0" axis="'wght' 375,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="1" axis="'wght' 375,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'wght' 475,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'wght' 525,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'wght' 600,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'wght' 600,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'wght' 650,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 750,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="1" axis="'wght' 750,'wdth' 75,'ROND' 70,'slnt' -10" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="0" axis="'wght' 850,'wdth' 75,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="1" axis="'wght' 850,'wdth' 75,'ROND' 70,'slnt' -10" />
+  </family>
+  <family name="roboto">
+    <font name="GoogleSansFlex-Regular" weight="100" slant="0" axis="'wght' 100,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="100" slant="1" axis="'wght' 100,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="0" axis="'wght' 250,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="1" axis="'wght' 250,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="0" axis="'wght' 375,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="1" axis="'wght' 375,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'wght' 475,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'wght' 525,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'wght' 575,'wdth' 85,'ROND' 65,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'wght' 575,'wdth' 85,'ROND' 65,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'wdth' 85,'ROND' 60,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'wght' 610,'wdth' 85,'ROND' 60,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 700,'wdth' 85,'ROND' 55,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="1" axis="'wght' 700,'wdth' 85,'ROND' 55,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="0" axis="'wght' 800,'wdth' 85,'ROND' 50,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="1" axis="'wght' 800,'wdth' 85,'ROND' 50,'slnt' -10,'opsz' 14" />
+  </family>
+  <family name="roboto-flex">
+    <font name="GoogleSansFlex-Regular" weight="100" slant="0" axis="'wght' 100,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="100" slant="1" axis="'wght' 100,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="0" axis="'wght' 250,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="1" axis="'wght' 250,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="0" axis="'wght' 375,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="1" axis="'wght' 375,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'wght' 475,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 85,'ROND' 70,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'wght' 525,'wdth' 85,'ROND' 70,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'wght' 575,'wdth' 85,'ROND' 65,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'wght' 575,'wdth' 85,'ROND' 65,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'wdth' 85,'ROND' 60,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'wght' 610,'wdth' 85,'ROND' 60,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 700,'wdth' 85,'ROND' 55,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="1" axis="'wght' 700,'wdth' 85,'ROND' 55,'slnt' -10,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="0" axis="'wght' 800,'wdth' 85,'ROND' 50,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="1" axis="'wght' 800,'wdth' 85,'ROND' 50,'slnt' -10,'opsz' 14" />
+  </family>
+  <family name="google-sans-text-medium-italic">
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'opsz' 14,'wght' 525,'ROND' 70,'slnt' -10,'wdth' 85" />
+  </family>
+  <family name="variable-display-small">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 90,'opsz' 36,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 90,'opsz' 36,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 36,'ROND' 70" />
+  </family>
+  <family name="google-sans-text-italic">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'opsz' 14,'wght' 475,'ROND' 70,'slnt' -10,'wdth' 85" />
+  </family>
+  <family name="variable-display-large">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 90,'opsz' 57,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 90,'opsz' 57,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 57,'ROND' 70" />
+  </family>
+  <family name="variable-body-large">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 85,'opsz' 14,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'wdth' 85,'opsz' 14,'ROND' 60" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 900,'wdth' 85,'opsz' 14,'ROND' 50" />
+  </family>
+  <family name="variable-headline-small">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 90,'opsz' 24,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 90,'opsz' 24,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 24,'ROND' 70" />
+  </family>
+  <family name="google-sans-text">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'opsz' 14,'wght' 475,'ROND' 70,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'opsz' 14,'wght' 475,'ROND' 70,'slnt' -10,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'opsz' 14,'wght' 525,'ROND' 70,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'opsz' 14,'wght' 525,'ROND' 70,'slnt' -10,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'opsz' 14,'wght' 575,'ROND' 65,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'opsz' 14,'wght' 575,'ROND' 65,'slnt' -10,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'opsz' 14,'wght' 610,'ROND' 60,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'opsz' 14,'wght' 610,'ROND' 60,'slnt' -10,'wdth' 85" />
+  </family>
+  <family name="variable-title-large">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 90,'opsz' 22,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 90,'opsz' 22,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 22,'ROND' 70" />
+  </family>
+  <family name="variable-label-large">
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 90,'opsz' 14,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 750,'wdth' 90,'opsz' 14,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 14,'ROND' 70" />
+  </family>
+  <family name="google-sans-bold">
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'opsz' 18,'wght' 610,'ROND' 60,'wdth' 90" />
+  </family>
+  <family name="variable-headline-large">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 90,'opsz' 32,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 90,'opsz' 32,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 32,'ROND' 70" />
+  </family>
+  <family name="variable-label-small">
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 90,'opsz' 11,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 750,'wdth' 90,'opsz' 11,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 11,'ROND' 70" />
+  </family>
+  <family name="variable-body-small">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 85,'opsz' 14,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'wdth' 85,'opsz' 14,'ROND' 60" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 900,'wdth' 85,'opsz' 14,'ROND' 50" />
+  </family>
+  <family name="google-sans-text-bold-italic">
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'opsz' 14,'wght' 610,'ROND' 60,'slnt' -10,'wdth' 85" />
+  </family>
+  <family name="variable-display-medium">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 90,'opsz' 45,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 90,'opsz' 45,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 45,'ROND' 70" />
+  </family>
+  <family name="variable-label-medium">
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 90,'opsz' 12,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 750,'wdth' 90,'opsz' 12,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 12,'ROND' 70" />
+  </family>
+  <family name="google-sans-medium">
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'opsz' 18,'wght' 525,'ROND' 70,'wdth' 90" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'opsz' 18,'wght' 610,'ROND' 60,'wdth' 90" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'opsz' 18,'wght' 700,'ROND' 55,'wdth' 90" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'opsz' 18,'wght' 900,'ROND' 50,'wdth' 90" />
+  </family>
+  <family name="google-sans">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'opsz' 14,'wght' 475,'ROND' 70,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'opsz' 14,'wght' 475,'ROND' 70,'slnt' -10,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'opsz' 14,'wght' 525,'ROND' 70,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'opsz' 14,'wght' 525,'ROND' 70,'slnt' -10,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'opsz' 14,'wght' 575,'ROND' 65,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'opsz' 14,'wght' 575,'ROND' 65,'slnt' -10,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'opsz' 14,'wght' 610,'ROND' 60,'wdth' 85" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'opsz' 14,'wght' 610,'ROND' 60,'slnt' -10,'wdth' 85" />
+  </family>
+  <family name="variable-title-medium">
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 90,'opsz' 16,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 750,'wdth' 90,'opsz' 16,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 16,'ROND' 70" />
+  </family>
+  <family name="google-sans-flex">
+    <font name="GoogleSansFlex-Regular" weight="100" slant="0" axis="'wght' 100,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="100" slant="1" axis="'wght' 100,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="0" axis="'wght' 250,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="200" slant="1" axis="'wght' 250,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="0" axis="'wght' 375,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="300" slant="1" axis="'wght' 375,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="400" slant="1" axis="'wght' 475,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="500" slant="1" axis="'wght' 525,'slnt' -10,'ROND' 70,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="0" axis="'wght' 575,'ROND' 65,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="600" slant="1" axis="'wght' 575,'slnt' -10,'ROND' 65,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'ROND' 60,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="1" axis="'wght' 610,'slnt' -10,'ROND' 60,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 700,'ROND' 55,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="1" axis="'wght' 700,'slnt' -10,'ROND' 55,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="0" axis="'wght' 800,'ROND' 50,'wdth' 85,'opsz' 14" />
+    <font name="GoogleSansFlex-Regular" weight="900" slant="1" axis="'wght' 800,'slnt' -10,'ROND' 50,'wdth' 85,'opsz' 14" />
+  </family>
+  <family name="variable-title-small">
+    <font name="GoogleSansFlex-Regular" weight="500" slant="0" axis="'wght' 525,'wdth' 90,'opsz' 14,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="800" slant="0" axis="'wght' 750,'wdth' 90,'opsz' 14,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 14,'ROND' 70" />
+  </family>
+  <family name="variable-headline-medium">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 90,'opsz' 28,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 650,'wdth' 90,'opsz' 28,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 1000,'wdth' 90,'opsz' 28,'ROND' 70" />
+  </family>
+  <family name="variable-body-medium">
+    <font name="GoogleSansFlex-Regular" weight="400" slant="0" axis="'wght' 475,'wdth' 85,'opsz' 14,'ROND' 70" />
+    <font name="GoogleSansFlex-Regular" weight="700" slant="0" axis="'wght' 610,'wdth' 85,'opsz' 14,'ROND' 60" />
+    <font name="GoogleSansFlex-Regular" weight="1000" slant="0" axis="'wght' 900,'wdth' 85,'opsz' 14,'ROND' 50" />
   </family>
 </fontFamilyUpdateRequest>

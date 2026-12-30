@@ -1,13 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
 <fallbackFontUpdateRequest>
   <family lang="zh-Hant,zh-Bopo" priority="1">
-    <font name="NotoSansCJKJP-Regular" weight="100" index="3" slant="0" axis="'wght' 400" />
-    <font name="NotoSansCJKJP-Regular" weight="200" index="3" slant="0" axis="'wght' 400" />
-    <font name="NotoSansCJKJP-Regular" weight="300" index="3" slant="0" axis="'wght' 425" />
-    <font name="NotoSansCJKJP-Regular" weight="400" index="3" slant="0" axis="'wght' 450" />
-    <font name="NotoSansCJKJP-Regular" weight="500" index="3" slant="0" axis="'wght' 500" />
-    <font name="NotoSansCJKJP-Regular" weight="600" index="3" slant="0" axis="'wght' 550" />
-    <font name="NotoSansCJKJP-Regular" weight="700" index="3" slant="0" axis="'wght' 600" />
-    <font name="NotoSansCJKJP-Regular" weight="800" index="3" slant="0" axis="'wght' 700" />
-    <font name="NotoSansCJKJP-Regular" weight="900" index="3" slant="0" axis="'wght' 800" />
+    <font weight="100" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 400" />
+    <font weight="200" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 400" />
+    <font weight="300" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 425" />
+    <font weight="400" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 450" />
+    <font weight="500" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 500" />
+    <font weight="600" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 550" />
+    <font weight="700" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 600" />
+    <font weight="800" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 700" />
+    <font weight="900" index="3" name="NotoSansCJKJP-Regular" slant="0" axis="'wght' 800" />
   </family>
 </fallbackFontUpdateRequest>
