@@ -10,13 +10,15 @@ Experimental **rootless Android system font customization**, recorded on a **Pix
 - `presets/zh-Hant.xml`: **the complete, unedited one-family / 9-font XML exported from the phone**, using the stock Noto Sans CJK TTC index 3, `lang="zh-Hant,zh-Bopo"`, `priority="1"` and custom weight mapping.
 - `scripts/check_presets.py`: Python standard-library-only **offline** XML parsing, root-element and duplicate `(weight, slant)` checks. It is **not** an Android runtime or font-signature validator.
 
-Source-upload SHA-256: Latin `df3f5210f2bdfa56172f9c2bf0e96888b01343f42b19cc5a4dd8952b58c852e9`; Chinese `010347e7afa763ba297b85c88598e206e2a9baf166b4c028860de3e1a6bb8940`. Re-export and compare byte-for-byte if a different revision is claimed.
+On-device SHA-256: Latin `eb96f4bd31b69ff46fc2651feff5b60e07abee09b0a34e45e0203b3cb39d121a`; Chinese `e78ef7c6b2414fa9d8475ac0a3dcd09d2d97cb427ee4296c746938af0cdf53b9`. Re-export and compare byte-for-byte if a different revision is claimed.
 
 ## Actual observations vs. remaining unknowns
 
 **Observed in the original Pixel experiment:** a Google-signed Google Sans Flex font and matching signature were accepted with `cmd font update`; `cmd font update-family` and `cmd font update-fallbacks` were used successfully, and `cmd font dump` showed modified English and Chinese mappings. For `sans-serif`, Android weights 100–900 mapped to `wght` 100, 250, 375, 475, 525, 575, 610, 700, 800; `wdth` 85 and `ROND` 70,70,70,70,70,65,60,55,50. Chinese `wght` mapping: 400,400,425,450,500,550,600,700,800.
 
-**Not independently re-tested:** applying these exact re-exported XML bytes on a freshly reset device, full coverage of the 27 families in all apps, reboot persistence, other Android devices, arbitrary third-party fonts, and exact output behavior of every locale variant. Device readback previously used `zh-Hant-TW,zh-Bopo-TW` while the source XML says `zh-Hant,zh-Bopo`; whether Android normalizes this is **UNKNOWN**. The readback observation is not a claim of byte-identical round-trip behavior. No raw device dump or screenshot is bundled.
+**Not independently re-tested:** applying these exact re-exported XML bytes on a freshly reset device, full coverage of the 27 families in all apps, other Android devices, arbitrary third-party fonts, and exact output behavior of every locale variant. Device readback previously used `zh-Hant-TW,zh-Bopo-TW` while the source XML says `zh-Hant,zh-Bopo`; whether Android normalizes this is **UNKNOWN**. The readback observation is not a claim of byte-identical round-trip behavior. No raw device dump or screenshot is bundled.
+
+**Post-reboot observation:** the Owner confirmed a reboot after customization. Subsequent readbacks matched all 18 sans-serif styles (including opsz 14 and italic slnt -10) and nine custom CJK entries. Older CJK entries remain. The phone hashes above supersede the upload hashes: the previous candidate had one extra terminal LF per XML. No fresh replay was performed; the remaining 26 named Latin families were not individually verified.
 
 ## Safer read-only checks (before any change)
 
@@ -40,7 +42,7 @@ cmd font update-fallbacks /data/local/tmp/zh-Hant.xml
 cmd font dump sans-serif
 ```
 
-The final dump can be searched for `langTag=zh-Hant` and inspected for the nine Chinese weight entries. Confirm each command's output and the screen appearance; **stop if a command fails**. After any restart or reboot, check again. These instructions have not been freshly replayed against these exact exported files.
+Search the final dump with `grep -i NotoSansCJK` and inspect TTC index 3 and the nine custom weight entries; locale-tag grep returned no matches in the latest check. This filtered output does not establish locale selection. Confirm each command's output and the screen appearance; **stop if a command fails**. After any restart or reboot, check again. These instructions have not been freshly replayed against these exact exported files.
 
 ## Recovery and safety limits
 
@@ -57,4 +59,4 @@ Candidate principles (not Owner-approved permanent rules): **reuse Android primi
 
 T1: flat readable structure; T2: deterministic offline sanity checks; T3: distinguish replay evidence from XML parsing; **T4: simple explicit invariants only (no unnecessary formal framework)**; T5: keep partial effects and recovery visible; T6: keep exact source hashes and device build; T7: leave device modifications and publishing to people, with no auto-execution.
 
-Review history: AGY independent static R1 reviewed initial commit `334647b` and returned **HOLD** for reproducible release. This revision addresses documentation and replaces reconstructed XML with phone exports; **R2 for SHA `bae8dcac` returned HOLD on byte fidelity, validator edge cases and documentation; R3 for this corrected SHA is pending. Device replay, release and Owner approval are distinct additional gates**.
+Review history: AGY independent static R1 reviewed initial commit `334647b` and returned **HOLD** for reproducible release. This revision addresses documentation and replaces reconstructed XML with phone exports; **R2 for SHA `bae8dcac` returned HOLD on byte fidelity, validator edge cases and documentation; R3 static PASS applies to `53ff57d`, not this subsequent provenance correction. The three-round review limit is exhausted. Owner approved publication, but the license and fresh replay gates remain open. Device replay, release and Owner approval are distinct additional gates**.
