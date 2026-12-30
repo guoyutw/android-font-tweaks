@@ -21,8 +21,8 @@ Source-upload SHA-256: Latin `df3f5210f2bdfa56172f9c2bf0e96888b01343f42b19cc5a4d
 ## Safer read-only checks (before any change)
 
 1. Confirm your phone/build and Shizuku/aShell shell access. Run `cmd font help` **on your device**; command syntax can differ by build.
-2. Run `cmd font dump sans-serif` and save its output *off the phone* for comparison. Keep copies of any existing XML, signed fonts and signatures needed to restore prior updates. A text dump alone is **not a restorable backup**.
-3. From a computer with Python 3 (optional), run `python scripts/check_presets.py`. This does not touch the device.
+2. Run `cmd font dump sans-serif` and save its output *off the phone*. This preset changes **27** named families, so also save readbacks for the other affected names from `latin.xml` where supported by `cmd font help` (e.g. `cmd font dump roboto`, `cmd font dump google-sans`, `cmd font dump variable-title-large`). A full unfiltered dump may be too large on some builds; record omitted families as unverified. Keep the prior XML, signed fonts and signatures separately. A text dump is **not a restorable backup**.
+3. From a computer with Python 3.9+ (optional), run `python scripts/check_presets.py`. This does not touch the device.
 4. Confirm the expected Android font PostScript names, variation axes (`wght`, `wdth`, `opsz`, `slnt`, `ROND`), and TTC index 3 before attempting to reuse these files. This specific Pixel used the installed name `GoogleSansFlex-Regular` and stock `NotoSansCJKJP-Regular`; naming and indices are **not universal**.
 
 ## Manual application (experimental; do not run blindly)
@@ -53,8 +53,8 @@ The final dump can be searched for `langTag=zh-Hant` and inspected for the nine 
 
 Goal: let another researcher **understand and independently test** a narrowly evidenced Android font configuration, with minimal new infrastructure and a clear way to distinguish verified observations from unknowns. Success requires a device-side replay and raw sanitized before/after evidence; XML parse success is not enough.
 
-Candidate principles (not Owner-approved permanent rules): **reuse Android primitives, minimize dependencies, show device evidence, preserve recovery information**. Following the Lulumi [Tomato v0.3 principles](https://github.com/guoyutw/lulumi-home/blob/main/skills/tomato-principles/SKILL.md), use an ordinary README plus raw XML and one no-dependency checker. **Do not add** installers, XML generators, CI services, multiple device presets, or safety-removing "simplifications" without demonstrated benefit.
+Candidate principles (not Owner-approved permanent rules): **reuse Android primitives, minimize dependencies, show device evidence, preserve recovery information**. Using this project's self-contained summary of the internal Tomato v0.3 engineering rubric (the original Home guide is private), keep an ordinary README plus raw XML and one no-dependency checker. **Do not add** installers, XML generators, CI services, multiple device presets, or safety-removing "simplifications" without demonstrated benefit.
 
 T1: flat readable structure; T2: deterministic offline sanity checks; T3: distinguish replay evidence from XML parsing; **T4: simple explicit invariants only (no unnecessary formal framework)**; T5: keep partial effects and recovery visible; T6: keep exact source hashes and device build; T7: leave device modifications and publishing to people, with no auto-execution.
 
-Review history: AGY independent static R1 reviewed initial commit `334647b` and returned **HOLD** for reproducible release. This revision addresses documentation and replaces reconstructed XML with phone exports; **R2 review, actual device replay, release and Owner approval are distinct pending gates**.
+Review history: AGY independent static R1 reviewed initial commit `334647b` and returned **HOLD** for reproducible release. This revision addresses documentation and replaces reconstructed XML with phone exports; **R2 for SHA `bae8dcac` returned HOLD on byte fidelity, validator edge cases and documentation; R3 for this corrected SHA is pending. Device replay, release and Owner approval are distinct additional gates**.
